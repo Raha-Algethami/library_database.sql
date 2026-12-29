@@ -47,11 +47,6 @@ Reem Ali     | Python Programming       | 2026-10-03
 ```
 
 ## Author
-
-**Raha Nasser Al-Gethami**
-**Computer engineering student**
-**Saudi Arabia**
-
 Computer Engineering Student  
 Taif University  
 Saudi Arabia
